@@ -28,6 +28,5 @@ Then visit http://localhost:8000
 A single self-contained `index.html` file (HTML, CSS and JavaScript). No frameworks and no build step.
 
 ## Notes
-- Questions are written for practice and follow the topics of the NCERT Class 6 textbooks (Ganita Prakash and Curiosity).
-- Textbook PDFs are not included in this repository.
-- Chapter content is still being expanded.
+- Questions are written for practice and follow the topics of the CBSE Class 6 textbooks 
+
